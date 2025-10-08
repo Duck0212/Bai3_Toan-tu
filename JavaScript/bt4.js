@@ -8,3 +8,8 @@ if (username === "admin" && password === "123") {
 } else {
   alert("Sai Tên tài khoản hoặc Mật khẩu");
 }
+
+//Phần sửa lại
+/*username === "admin" && password === "123"
+  ? "Đăng nhập thành công"
+  : "Sai Tên tài khoản hoặc Mật khẩu";*/
